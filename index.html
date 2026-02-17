@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fasaha Information Technology</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+    color:#fff;
+}
+
+/* HEADER */
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo{
+    height:55px;
+    border-radius:50%;
+    border:3px solid #00f7ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#00f7ff;
+}
+
+.menu-toggle{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+/* HERO */
+#banner{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:0 20px;
+    background:linear-gradient(135deg,#141e30,#243b55);
+}
+
+#banner h1{
+    font-size:45px;
+    background:linear-gradient(90deg,#00f7ff,#ff00c8);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.tagline{
+    margin-top:15px;
+    font-size:18px;
+    opacity:0.9;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 30px;
+    border-radius:30px;
+    background:linear-gradient(90deg,#00f7ff,#ff00c8);
+    color:#000;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* SECTION */
+section{
+    padding:100px 8%;
+    text-align:center;
+}
+
+h2{
+    margin-bottom:30px;
+    color:#00f7ff;
+}
+
+/* SERVICES */
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.service-card{
+    background:rgba(255,255,255,0.05);
+    padding:25px;
+    border-radius:15px;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+    background:linear-gradient(90deg,#00f7ff,#ff00c8);
+    color:#000;
+}
+
+/* OVERVIEW */
+.overview{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.overview-box{
+    background:rgba(255,255,255,0.05);
+    padding:25px;
+    border-radius:15px;
+    width:300px;
+}
+
+/* DIRECTOR */
+.director{
+    max-width:350px;
+    margin:auto;
+    background:rgba(255,255,255,0.05);
+    padding:25px;
+    border-radius:20px;
+}
+
+.director img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    margin-bottom:15px;
+}
+
+/* STATS */
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.stat h3{
+    font-size:40px;
+    color:#00f7ff;
+}
+
+/* WHY */
+.why{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.why-card{
+    background:rgba(255,255,255,0.05);
+    padding:20px;
+    border-radius:15px;
+}
+
+/* CONTACT */
+form{
+    max-width:400px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:8px;
+    border:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:linear-gradient(90deg,#00f7ff,#ff00c8);
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    background:#111;
+    padding:25px;
+    text-align:center;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    color:#fff;
+    text-decoration:none;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    nav ul{
+        display:none;
+        flex-direction:column;
+        background:#111;
+        position:absolute;
+        top:70px;
+        right:0;
+        width:200px;
+        padding:20px;
+    }
+
+    nav ul.show{
+        display:flex;
+    }
+
+    .menu-toggle{
+        display:block;
+    }
+ .about-image {
+    width: 80%;
+    max-width: 600px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+h4{
+    font-size:25px;
+    background:linear-gradient(90deg,#00f7ff,#ff00c8);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.jpg" class="logo">
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <nav>
+        <ul id="nav-links">
+            <li><a href="#banner">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+                <h4>Key Links:</h4>
+             <li> <a href="https://nitda.gov.ng"style="color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none;">NITDA</a></li>
+ <li> <a href="https://jict.jigawastate.gov.ng"style="color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none;">JISITDEA</a></li>
+  <li> <a href="https://nimc.gov.ng"style="color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none;">NIMC</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="banner">
+    <h1>FASAHA INFORMATION TECHNOLOGY</h1>
+    <p class="tagline">Empowering Youth Through Technology & Innovation</p>
+    <a href="#services" class="btn">Explore Services</a>
+</section>
+<center>
+    <img src="image2.jpg" alt="Our Team" class="about-image">
+     <h4> Education And Empowering Youth Through Technology & Innovation
+</h42>
+</br>
+    <h2>FROM DIRECTOR DESK</h2>
+    <P>" Is to provide affordable, high-quality digital literacy and technology solutions for communities and businesses"</P>
+    </br>
+      <img src="image 5.png" alt="Our Team" class="about-image">
+      </div></br>
+  <h2>Vision & Mission</h2>
+    <div class="overview">
+        <div class="overview-box">
+            <h3>Vision</h3>
+            <p>To become a leading digital innovation hub in Nigeria.</p>
+        </div>
+        
+        <div class="overview-box">
+            <center>
+            <h3>Mission</h3>
+            <p>Providing affordable and high-quality ICT solutions for communities and businesses.</p>
+        </div>
+    </div>
+
+    <br><br>
+
+    <div class="director">
+        <center>
+        <img src="Md.jpg" alt="Umar Garba">
+        <h3>Umar Garba</h3>
+        <p>Founder & Managing Director</p>
+        <p>Fasaha Information Technology.</p>
+          <a href="mailto:umargarbasara@gmail.com" class="btn">📧</a>
+    <a href="tel:+2349073716126" class="btn">📞</a>
+  <a href="https://www.facebook.com/profile.php?id=100070073617997" class="btn">
+      ⓕ
+      </a>
+    </div></br>
+      <div class="director">
+        <img src="aliyu.png" alt="Umar Garba">
+        <h3>Aliyu Abubakar</h3>
+        <p>Founder & Managing Director</p>
+        <p>Fasaha GSM & Computer Maintainance.</p>
+          <a href="mailto:Aliyuabubakarsara@gmail.com" class="btn">📧</a>
+    <a href="tel:+2349073716126" class="btn">📞</a>
+  <a href="https://www.facebook.com/profile.php?id=100070073617997" class="btn">
+      ⓕ
+      </a>
+    </div>
+    <div class="visit">
+       <h3>Visit Our Partner</h3><br>
+            
+    <a href="https://nitda.gov.ng" target="_blank"  style="background-color: #00f7ff; color: black; padding: 10px 20px; border-radius: 5px; text-decoration: none;">NITDA PORTAL</a>
+<a href="https://jict.jigawastate.gov.ng" target="_blank"  style="background-color: #00f7ff; color: black; padding: 10px 20px; border-radius: 5px; text-decoration: none;">JISITDEA PORTAL </a>
+</div>
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+        <div class="service-card">ICT Training & Certification</div>
+        <div class="service-card">Software Development</div>
+        <div class="service-card">Website Design & Hosting</div>
+        <div class="service-card">Graphic Design</div>
+        <div class="service-card">Computer & Phone Repairs</div>
+        <div class="service-card">NIN Enrollment</div>
+            <a href="https://forms.gle/x8YBmoCqP3erfjUg8" class="btn">Register Now</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Fasaha Information Technology is committed to empowering individuals and organizations 
+        with essential digital skills and modern ICT solutions.
+    </p>
+    <h2>Vision & Mission</h2>
+    <div class="overview">
+        <div class="overview-box">
+            <h3>Vision</h3>
+            <p>To become a leading digital innovation hub in Nigeria.</p>
+        </div>
+        <div class="overview-box">
+            <h3>Mission</h3>
+            <p>Providing affordable and high-quality ICT solutions for communities and businesses.</p>
+        </div>
+    </div>
+
+    <br><br>
+
+ 
+</section>
+
+<section>
+    <h2>Our Impact</h2>
+    <div class="stats">
+        <div class="stat">
+            <h3>200+</h3>
+            <p>Students Trained</p>
+        </div>
+        <div class="stat">
+            <h3>5+</h3>
+            <p>Years Experience</p>
+        </div>
+        <div class="stat">
+            <h3>100%</h3>
+            <p>Client Satisfaction</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Why Choose Us</h2>
+    <div class="why">
+        <div class="why-card">Certified ICT Trainers</div>
+        <div class="why-card">Affordable Pricing</div>
+        <div class="why-card">Modern Equipment</div>
+        <div class="why-card">Reliable Technical Support</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <a href="mailto:umargarbasara@gmail.com" class="btn">Send Email</a>
+    <a href="tel:+2349073716126" class="btn">Call Us</a>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p>📍 No. 23 Maiduguri Road, Sara, Gwaram LG, Jigawa, Nigeria</p>
+</section>
+
+<a href="https://wa.me/2349073716126" class="whatsapp">💬</a>
+
+<footer>
+    <div class="key links">
+      <center>
+          <h5>Key Links:</h5>
+ <a href="https://nitda.gov.ng"style="color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none;">NITDA</a></h6>
+  <a href="https://jict.jigawastate.gov.ng"style="color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none;">JISITDEA</a>
+   <a href="https://nimc.gov.ng"style="color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none;">NIMC</a>
+   </div></br>
+    <p>© 2025 Fasaha Information Technology</p>
+    <p>Developed by Umar Garba</p>
+</footer>
+
+<script>
+function toggleMenu(){
+    document.getElementById("nav-links").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
